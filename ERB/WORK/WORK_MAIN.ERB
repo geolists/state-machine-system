@@ -1,0 +1,23 @@
+﻿;==============================================
+;@WORK_MAIN
+;仕事のメイン処理
+;==============================================
+@WORK_MAIN
+DRAWLINE
+PRINTFORML ～～仕事～～
+PRINTL 何の仕事を行いますか？
+PRINTL 
+PRINTL [0] - 開発
+PRINTL [1] - デバッグ
+PRINTL [2] - 戻る
+
+CALL SENTAKUSHI,3
+
+SELECTCASE RESULT
+	CASE 0
+		PRINTFORML 開発を行った。進捗が20増加した。
+	CASE 1
+		PRINTFORML デバッグを行った。進捗が20増加した。
+	CASE 2
+		;何もしない
+ENDSELECT
